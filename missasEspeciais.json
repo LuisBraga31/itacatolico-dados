@@ -40,7 +40,6 @@
       "id": 3,
       "dia": "31 de Dezembro",
       "horarios": [
-        {"id": 1, "igreja": "São Benedito", "hora": "15h"},
         {"id": 2, "igreja": "Nossa Senhora das Graças", "hora": "18h"},
         {"id": 3, "igreja": "São José Operário", "hora": "18h"},
         {"id": 4, "igreja": "São Benedito", "hora": "19h"},
@@ -61,7 +60,6 @@
         {"id": 3, "igreja": "Nossa Senhora da Soledade", "hora": "10h"},
         {"id": 4, "igreja": "São José Operário", "hora": "10h"},
         {"id": 5, "igreja": "Convento", "hora": "10h30"},
-        {"id": 6, "igreja": "São Benedito", "hora": "15h"},
         {"id": 7, "igreja": "São Judas Tadeu", "hora": "16h"},
         {"id": 8, "igreja": "Nossa Senhora das Graças", "hora": "18h"},
         {"id": 9, "igreja": "São José Operário", "hora": "19h"},
